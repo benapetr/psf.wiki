@@ -10,10 +10,15 @@ It's defined in psf/includes/htmlpage.php and it's contained in the default clas
 Variables
 =================
 
-'''Title''': title of a page
-'''Body''':  body of a page (not a full html source code, but user defined body), in most cases you never need to directly use this
+**Title**: title of a page
+
+**Body**:  body of a page (not a full html source code, but user defined body), in most cases you never need to directly use this
 
 Functions
 =================
 
-'''PrintHtml''': Prints a html source code of a page into stdout
+**AppendHtmlLine($html, $indent = -1)**: Insert a line of html into body of a page (to bottom of the body). If $indent contains anything else than -1 it's indented by that value, if it's -1 the indentation is automatic.
+
+**IndentText($text, $in)**: Static function, returns a block of text defined in $text indented by value $in.
+
+**PrintHtml()**: Prints a html source code of a page into stdout
