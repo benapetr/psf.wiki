@@ -7,7 +7,9 @@ Variables
 
 **BorderSize**: Size of a border, by default 1
 
+**Width**: Defines a width of table, by default NULL (if you don't set it, there will be no default for a table)
+
 Functions
 ===========
 
-**ToHtml()**
+**ToHtml()**: Returns a html code for table
