@@ -18,3 +18,22 @@ Parameters:
 * **$default_style**: can be an instance of HtmlTable_Cell that is forked for every new cell
 
 **ToHtml()**: Returns a html code for table
+
+Examples
+===========
+
+Create a simple webpage with html table:
+
+    $web = new HtmlPage("Table example");
+    $web->AppendParagraph("This is an example table:");
+    # Create a table object
+    $table = new HtmlTable();
+    $web->AppendObject($table);
+    
+    # Table can be modified even after it was added to html page
+    $table->Headers = [ "Name", "Value", "Description" ];
+    $table->AppendRow(["PvPStructureDecayPeriodMultiplier", "10", "PVP Structure decay is 10 times longer"]);
+    $table->AppendRow(["PvPStructureDecay", "true", "If you leave the server, players will be allowed to destroy your structures after several weeks, unless you come back to server"]);
+    
+    # Display html
+    $web->PrintHtml();
