@@ -12,4 +12,9 @@ Variables
 Functions
 ===========
 
+**AppendRow(array $cells, $default_style = NULL)**: Insert a row to end of table
+Parameters:
+* **$cells**: strings that are used to fill in the cells in row (example: ```[ "cell 1", "cell 2" ]```)
+* **$default_style**: can be an instance of HtmlTable_Cell that is forked for every new cell
+
 **ToHtml()**: Returns a html code for table
