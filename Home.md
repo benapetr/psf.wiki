@@ -1,5 +1,7 @@
 Welcome to the psf wiki!
 
+Doxygen class docs: http://petr.insw.cz/psf/docs/html/annotated.html
+
 
 # Class reference list:
 
