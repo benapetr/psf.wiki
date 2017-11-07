@@ -14,6 +14,8 @@ Variables
 
 **Body**:  body of a page (not a full html source code, but user defined body), in most cases you never need to directly use this
 
+**UseTidy**: if set to true the output HTML code will be formatted using PHP tidy module. This module must be installed on server for this to work.
+
 Functions
 =================
 
