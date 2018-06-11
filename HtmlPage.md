@@ -24,3 +24,12 @@ Functions
 **IndentText($text, $in)**: Static function, returns a block of text defined in $text indented by value $in.
 
 **PrintHtml()**: Prints a html source code of a page into stdout
+
+Internal resource loading
+=================
+Each page object has attributes (array):
+
+* InternalCss
+* InternalJs
+
+Appending to these will generate appropriate header code to include CSS / JS into webpage.
