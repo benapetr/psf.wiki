@@ -2,6 +2,7 @@ Welcome to the psf wiki!
 
 Doxygen class docs: http://petr.insw.cz/psf/docs/html/annotated.html
 
+**IMPORTANT:** PSF contains huge amount of classes and I don't have time to write a lengthy documentation for all of them. This wiki contains just a small subset now. You are welcome to extend it. For a list of all classes, use doxygen, or browse the code.
 
 # Class reference list:
 
